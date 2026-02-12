@@ -1,0 +1,21 @@
+            <div class="carousel-item active">
+            <img src="./image/imgi_3_benito_druck.jpg" class="d-block" alt="..." style="height: 671px; width: 100%;">
+            </div>
+                       <div class="carousel-item active">
+            <img src="./image/imgi_4_Catwalk_am_Bahnhof_Zurich_Oerlikon_Peter_Arn.jpg" class="d-block" alt="..." style="height: 671px; width: 100%;">
+            </div>
+            <div class="carousel-item active">
+            <img src="./image/imgi_5_Cool_Power_commended-LPOTY_UK_Steve_Cole.jpg" class="d-block" alt="..." style="height: 671px; width: 100%;">
+            </div>
+                       <div class="carousel-item active">
+            <img src="./image/imgi_6_Dawn_of_Another_Day_Sky_Matthews.jpg class="d-block" alt="..." style="height: 671px; width: 100%;">
+            </div>
+                        <div class="carousel-item active">
+            <img src="./image/imgi_7_Desert_Beauty_Christoph_Fischer (1).jpg" class="d-block" alt="..." style="height: 671px; width: 100%;">
+            </div>
+                        <div class="carousel-item active">
+            <img src="./image/imgi_8_If_Only_We_Could_Turn_Back_Time_Anna_Kwa.jpg" class="d-block" alt="..." style="height: 671px; width: 100%;">
+            </div>
+                        <div class="carousel-item active">
+            <img src="./image/imgi_9_Europes_best_View_Fabian_Fortmann.jpg" class="d-block" alt="..." style="height: 671px; width: 100%;">
+            </div>
