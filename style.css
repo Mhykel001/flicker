@@ -4,8 +4,8 @@
 
 .carousel-img {
     height: 90vh;
+    min-height: 420px;
     object-fit: cover;
-
 }
 
 .custom-navbar {
@@ -17,23 +17,32 @@
     height: auto;
 }
 
+.nav-search-form {
+    width: 50%;
+    margin-left: 20%;
+}
+
 #hero-text {
     position: absolute;
     color: #fff;
     text-align: center;
-    left: 30%;
-    top: 35%;       
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(92vw, 700px);
+    padding: 0 12px;
 }
 
 #hero-text h1 {
-    font-size: 60px;
+    font-size: clamp(2rem, 5vw, 3.75rem);
     font-weight: 700;
     text-shadow: 2px 2px 2px black;
 }
 
 #hero-text p {
-    font-size: 25px;
-    width: 600px;
+    font-size: clamp(1rem, 2.2vw, 1.56rem);
+    width: min(100%, 600px);
+    margin: 0 auto;
     font-weight: 600;
     text-shadow: 2px 2px 2px black;
 }
@@ -58,11 +67,13 @@
 
 #footer {
     background-color: #000;
+    height: auto;
     padding: 24.5px;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 55px;
+    gap: 22px;
     border: none;
 }
 
@@ -85,4 +96,80 @@
 #socials img {
     width: 25px;
     height: 25px;
+}
+
+@media (max-width: 991.98px) {
+    .custom-navbar {
+        background-color: #000000b8;
+    }
+
+    .nav-search-form {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .carousel-img {
+        height: 75vh;
+    }
+
+    #hero-text {
+        top: 54%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .navbar-brand img {
+        width: 90px;
+    }
+
+    .carousel-img {
+        height: 70vh;
+        min-height: 360px;
+    }
+
+    #hero-text {
+        width: min(94vw, 560px);
+        top: 56%;
+    }
+
+    #hero-text p {
+        font-weight: 500;
+    }
+
+    #button {
+        display: inline-block;
+        padding: 9px 16px;
+    }
+
+    #footer {
+        padding: 18px 14px;
+        gap: 14px;
+    }
+
+    #footer a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .carousel-img {
+        height: 65vh;
+        min-height: 320px;
+    }
+
+    #hero-text {
+        top: 58%;
+    }
+
+    #hero-text h1 {
+        margin-bottom: 10px;
+    }
+
+    #hero-text p {
+        margin-bottom: 14px;
+    }
+
+    #footer {
+        justify-content: flex-start;
+    }
 }
